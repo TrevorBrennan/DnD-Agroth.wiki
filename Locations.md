@@ -13,4 +13,4 @@
        * [[Naril|Naril]]
        * [[Darif Monestary|Darif-Monestary]]
  * [[Quim|Quim]]
-* [[Calarus|Quim]]
+* [[Calarus|Calarus]]
