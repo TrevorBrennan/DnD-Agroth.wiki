@@ -4,5 +4,6 @@ Northern Region with warm weather. The soil is rich as the result of deposits fr
 | Attributes | |
 |---|---|
 | Domain Type | [[Range|Domain-Type-Range]] |
+| Ruled By | |
 | Parent Domain | [[Agroth|Agroth]] |
 | Child Domains | |
