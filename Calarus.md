@@ -7,6 +7,6 @@ Domain Level: Range
 
 **Child Domains**
 
-| Stat | Value |
+| Attributes | |
 |---|---|
 | Domain Type | Range |
