@@ -1,7 +1,7 @@
-# Locations
-### Agroth
-### Nar
-### Estabrook
+# [[Locations|Locations]]
+### [[Agroth|Agroth]]
+### [[Nar|Nar]]
+### [[Estabrook|Estabrook]]
 
 # People
 ### Pavel Marsk
