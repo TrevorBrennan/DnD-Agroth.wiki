@@ -1,13 +1,16 @@
-# [[Locations|Locations]]
+# [[Atlas|Atlas]]
 ### [[Agroth|Agroth]]
 ### [[Nar|Nar]]
 ### [[Estabrook|Estabrook]]
 
-# People
+# [[Cencus|Cencus]]
 ### Pavel Marsk
 ### Clarity
 ### Delg
 
-# Lore
-### History of Agroth
+# [[Lore|Lore]]
+### [[History of Agroth|]History-of-Agroth]]
 ### [[Ag|Ag]]
+
+# [[Factions|Factions]]
+### [[Order of the Candle|Order-of-the-Candle]]
