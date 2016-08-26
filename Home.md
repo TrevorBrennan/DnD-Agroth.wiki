@@ -10,4 +10,4 @@
 
 # Lore
 ### History of Agroth
-### Ag
+### [[Ag|Ag]]
