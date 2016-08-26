@@ -1,0 +1,11 @@
+The primary Deity of Agroth. Believers are wide-spread throughout the land. Her teachings are that of order and discovery. Her wish is for civilization to continue and prosper, continually finding new ways to better itself. 
+
+The Order of the Candle holds the real truth about Ag however. Ag was an Idea originally thought up by the First Great Lord who united all peoples under the flag of Agroth. The idea was to use religion to promote values that he thought would best benefit the newly unified kingdom. It was also used as a cover for the Great Lord's covert intelligence network, The Order of the Candle. Over time the people came to worship Ag, or at least accept her as a permanent fixture in Agrothian society. The idea of Ag continued in this fashion for several centuries.
+
+Then, one day the sheer volume of faith energy being poured out in the name of Ag condensed, and Ag came into true existence. It is said that her first appearance to mortals was at a convening of the elders of the Order of the Candle. The shock of her sudden appearance in their sealed chamber caused three elders to collapse of heart attacks. Ag turned to one of the remaining elders and bit him to call on her power to bring his comrades back to life, and thus the first divine action preformed under the power of Ag was performed. From this point on, true clerics of Ag were now possible and the many rangers and wizards trying to continue the ruse were able to relax with the knowledge that they now truly were who they have been pretending to be for most of their lives.
+
+Since then, the elder councils throughout history have been greeted by Ag and s great deal of information has been gathered about her nature and how she came into existence. She seems to be a combination of the ideals the First Great Lord hoped would be held by his people, and the mechanisms through which he was able to create and maintain Agroth's unity.
+
+| Attribute | |
+| --- | --- |
+| Domains | Knowledge, Life, Light (Trickery, War) |
