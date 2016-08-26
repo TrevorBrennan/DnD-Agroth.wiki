@@ -11,6 +11,6 @@
     * [[Wesnar|Wesnar]]
        * [[Crossnar|Crossnar]]
        * [[Naril|Naril]]
-       * [[Darif Monestary|Darif-Monestary]]
+       * [[Dolmar Monestary|Dolmar-Monestary]]
  * [[Quim|Quim]]
 * [[Calarus|Calarus]]
