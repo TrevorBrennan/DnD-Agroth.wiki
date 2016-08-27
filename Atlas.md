@@ -1,4 +1,4 @@
-### [[Locations Index|Locations-index]]
+# Structure
 
 ## Agroth
 
@@ -18,4 +18,23 @@ Has no unique governance, but is simply a useful categorization of land. Regions
 
 ## Stead-Hold
 
-A small village ruled over by a Steadholder. This can include a small walled city, or a loose collection of farms. 
+A small village ruled over by a Steadholder. This can include a small walled city, or a loose collection of farms.
+
+# Index
+
+[[Agroth|Agroth]]
+* [[Aole|Aole]]
+ * [[Nar|Nar]]
+    * [[Esnar|Esnar]]
+    * [[Midnar|Midnar]]
+       * [[Estabrook|Estabrook]]
+       * [[Gridnar Mine Coloney|Gridnar-Mine-Coloney]]
+       * [[Gridnar Mountain|Gridnar-Mountain]]
+    * [[Nonar|Nonar]]
+    * [[Sonar|Sonar]]
+    * [[Wesnar|Wesnar]]
+       * [[Crossnar|Crossnar]]
+       * [[Naril|Naril]]
+       * [[Dolmar Monestary|Dolmar-Monestary]]
+ * [[Quim|Quim]]
+* [[Calarus|Calarus]]
