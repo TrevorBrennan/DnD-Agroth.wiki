@@ -1,0 +1,1 @@
+A[n unfinished] collection of all named NPCs present in Agroth.
