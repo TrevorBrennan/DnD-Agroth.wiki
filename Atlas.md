@@ -1,3 +1,5 @@
+### [[Locations Index|Locations-index]]
+
 ## Agroth
 
 The collection of ranges first united by the First Great Lord. Unlike previous times where the lands united under one ruler were called a kingdom, empire, or nation, Agroth is always refereed to as Agroth. This is to show the unity in that there can be no other entity like it.
