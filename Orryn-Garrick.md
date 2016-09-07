@@ -1,0 +1,1 @@
+Lord of [[Aole|Aole]].
