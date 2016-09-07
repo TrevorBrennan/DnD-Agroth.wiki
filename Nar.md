@@ -1,1 +1,1 @@
-Ruled By: [[Lorilla Turen|Lorilla Turen]]
+Ruled By: [[Lorilla Turen|Lorilla_Turen]]
