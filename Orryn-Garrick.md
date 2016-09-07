@@ -1,3 +1,3 @@
 Lord of [[Aole|Aole]].
 
-Father of [[Count Frug Garrick|Frug Garrick]].
+Father of [[Frug Garrick|Frug Garrick]], Count of [[Quim|Quim]].
