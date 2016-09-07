@@ -1,1 +1,1 @@
-Ruled By: [[Countess Turen|Lorilla Turen]]
+Ruled By: [[Countess Turen|Lorilla Turen]].
