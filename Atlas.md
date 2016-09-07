@@ -37,4 +37,8 @@ A small village ruled over by a Steadholder. This can include a small walled cit
        * [[Naril|Naril]]
        * [[Dolmar Monestary|Dolmar-Monestary]]
  * [[Quim|Quim]]
+    * [[Bale|Bale]]
+       * [[Frugen|Frugen]]
+    * [[Mang|Mang]]
+    * [[Rhet|Rhet]]
 * [[Calarus|Calarus]]
