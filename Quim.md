@@ -1,1 +1,1 @@
-Ruled by [[Frug Garrick|Frug Garrick]].
+Ruled by [[Count Garrick|Frug Garrick]].
