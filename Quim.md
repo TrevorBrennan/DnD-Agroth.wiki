@@ -1,0 +1,1 @@
+Ruled by [[Frug Garrick|Frug Garrick]].
