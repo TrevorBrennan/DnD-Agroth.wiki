@@ -1,0 +1,1 @@
+Ruled by [[Lord Garrick|Orryn Garrick]].
