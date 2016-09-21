@@ -1,4 +1,4 @@
-Advisor to [[Frug Garrick|Frug_Garrick]], Count of [[Quim|Quim]].
+Advisor to [[Frug Garrick|Frug Garrick]], Count of [[Quim|Quim]].
 
 This week, you will be playing a poisoner who is working for Dale. You are CE or NE with a bit of hysteria. You are devoted to Dale because he supplies you with resources for making new poisons, and targets to poison. You are resistant to revealing anything about Dale because you believe that even if you are arrested, when you escape you can go back to Dale and continue poisoning.
 
