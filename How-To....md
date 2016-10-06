@@ -1,1 +1,1 @@
-[!Make a Magic Item]]
+[[Make a Magic Item|Make-a-Magic-Item]]
