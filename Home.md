@@ -3,7 +3,7 @@
 ### [[Nar|Nar]]
 ### [[Estabrook|Estabrook]]
 
-# [[Cencus|Cencus]]
+# [[Census|Census]]
 ### Pavel Marsk
 ### Clarity
 ### Delg
